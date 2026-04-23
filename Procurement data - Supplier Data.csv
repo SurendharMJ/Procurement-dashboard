@@ -1,0 +1,6 @@
+Supplier_ID,Supplier_Name,Region,Payment_Terms,Risk_Score
+SUP-001,ABC Electricals,North,30 days,Low
+SUP-002,XYZ Suppliers,South,15 days,Medium
+SUP-003,Global Tech,East,45 days,Low
+SUP-004,Prime Logistics,West,30 days,High
+SUP-005,Metro Distributors,North,20 days,Low

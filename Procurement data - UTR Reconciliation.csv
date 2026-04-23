@@ -1,0 +1,5 @@
+UTR_Number,Status,Amount,Reconciled_Date
+UTR-9001,Matched,"5,000",2024-01-29
+UTR-9002,Pending,"3,200",-
+UTR-9003,Exception,"7,500",-
+UTR-9004,Matched,"2,800",2024-02-01
